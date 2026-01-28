@@ -1,0 +1,46 @@
+{
+  "recipients": {
+    "ar": {
+      "individuals": [
+        { "id": 1, "name": "فهد عبد العزيز الشمري", "type": "individual", "role": "معتمد", "avatar": "https://i.ibb.co/gMvc5my4/Muhammad-Abdel-Latif.png" },
+        { "id": 2, "name": "سمية الجهني", "type": "individual", "role": "مشارك", "avatar": "https://i.ibb.co/SDHqJjc5/Sunni-Abdullah.png" },
+        { "id": 3, "name": "ماجد حسن العتيبي", "type": "individual", "role": "دارس", "avatar": "https://i.ibb.co/MxxBdG0K/Ahmed-Abdullah.jpg" },
+        { "id": 4, "name": "تركي محمد الجهني", "type": "individual", "role": "مشارك بديل" },
+        { "id": 5, "name": "سلمان ناصر الشمري", "type": "individual", "role": "دارس", "avatar": "https://i.ibb.co/gMvc5my4/Muhammad-Abdel-Latif.png" },
+        { "id": 6, "name": "علي عبد الله القحطاني", "type": "individual", "role": "مشارك" },
+        { "id": 8, "name": "أحمد محمد الراشد", "type": "individual", "role": "دارس" }
+      ],
+      "groups": [
+        { "id": 101, "name": "مجموعة أ (أ)", "type": "group", "members": [1, 2, 3] },
+        { "id": 102, "name": "مجموعة ب (ب)", "type": "group", "members": [4, 5] }
+      ],
+      "roles": [
+        { "id": 201, "name": "دارس", "type": "role" },
+        { "id": 202, "name": "مشارك", "type": "role" },
+        { "id": 203, "name": "معتمد", "type": "role" },
+        { "id": 204, "name": "مشارك بديل", "type": "role" }
+      ]
+    },
+    "en": {
+      "individuals": [
+        { "id": 1, "name": "Fahd Abdulaziz Al-Shammari", "type": "individual", "role": "Approved", "avatar": "https://i.ibb.co/gMvc5my4/Muhammad-Abdel-Latif.png" },
+        { "id": 2, "name": "Samiha Al-Jahni", "type": "individual", "role": "Participant", "avatar": "https://i.ibb.co/SDHqJjc5/Sunni-Abdullah.png" },
+        { "id": 3, "name": "Majid Hassan Al-Otaibi", "type": "individual", "role": "Student", "avatar": "https://i.ibb.co/MxxBdG0K/Ahmed-Abdullah.jpg" },
+        { "id": 4, "name": "Turki Muhammad Al-Jahni", "type": "individual", "role": "Alternate Participant" },
+        { "id": 5, "name": "Salman Nasser Al-Shammari", "type": "individual", "role": "Student", "avatar": "https://i.ibb.co/gMvc5my4/Muhammad-Abdel-Latif.png" },
+        { "id": 6, "name": "Ali Abdullah Al-Qahtani", "type": "individual", "role": "Participant" },
+        { "id": 8, "name": "Ahmed Muhammad Al-Rashid", "type": "individual", "role": "Student" }
+      ],
+      "groups": [
+        { "id": 101, "name": "Group A (A)", "type": "group", "members": [1, 2, 3] },
+        { "id": 102, "name": "Group B (B)", "type": "group", "members": [4, 5] }
+      ],
+      "roles": [
+        { "id": 201, "name": "Student", "type": "role" },
+        { "id": 202, "name": "Participant", "type": "role" },
+        { "id": 203, "name": "Approved", "type": "role" },
+        { "id": 204, "name": "Alternate Participant", "type": "role" }
+      ]
+    }
+  }
+}
